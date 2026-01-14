@@ -1,0 +1,9 @@
+opencv-python
+ultralytics
+mediapipe
+face_recognition
+mpose
+numpy
+scikit-learn
+joblib
+pandas
